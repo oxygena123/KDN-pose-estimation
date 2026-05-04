@@ -1,0 +1,5 @@
+./real/img000120real.jpg 1
+./real/img000187real.jpg 1
+./real/img000195real.jpg 1
+./real/img000240real.jpg 1
+./real/img000450real.jpg 1

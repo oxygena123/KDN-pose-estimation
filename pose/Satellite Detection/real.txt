@@ -1,0 +1,5 @@
+./real/img000120real.jpg b'satellite 0.94' 189 357 1063 1054
+./real/img000187real.jpg b'satellite 0.95' 94 548 1200 1543
+./real/img000195real.jpg b'satellite 0.94' 107 362 1200 1316
+./real/img000240real.jpg b'satellite 0.95' 58 221 844 1023
+./real/img000450real.jpg b'satellite 0.94' 128 342 1003 1296
